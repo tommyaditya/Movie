@@ -1,0 +1,338 @@
+{
+  "hasMore": {
+    "skip": 20
+  },
+  "tracks": [
+    {
+      "_id": "68f7ffead191b5849eeab8bf",
+      "eId": "/yt/l8H38U4nZag",
+      "name": "The Twilight Sad - There's A Girl In The Corner (Official Audio)",
+      "img": "https://img.youtube.com/vi/l8H38U4nZag/hqdefault.jpg",
+      "uId": "4d94501d1f78ac091dbc9b4d",
+      "uNm": "Adrien Joly",
+      "pl": null,
+      "pId": "68f7ffead191b5849eeab8bf",
+      "nbR": 7,
+      "nbL": 2,
+      "score": 9,
+      "trackUrl": "//youtube.com/watch?v=l8H38U4nZag"
+    },
+    {
+      "_id": "68fce1a9d191b5849eeab955",
+      "eId": "/yt/TAE5VlJkXSs",
+      "name": " Snõõper - Company Car",
+      "img": "https://i.ytimg.com/vi/TAE5VlJkXSs/default.jpg",
+      "uId": "5911f8e098267ba4b34b8424",
+      "uNm": "ROBIT",
+      "pl": {
+        "id": 308,
+        "name": "Indie, pop, alternative, new wave 279"
+      },
+      "pId": "68fce1a9d191b5849eeab955",
+      "nbR": 5,
+      "nbL": 3,
+      "score": 8,
+      "trackUrl": "//youtube.com/watch?v=TAE5VlJkXSs"
+    },
+    {
+      "_id": "68f63fb7d191b5849eeab870",
+      "eId": "/yt/xBt0MMxDNOw",
+      "name": "Maddie Ashman - I hate goodbyes",
+      "img": "https://i.ytimg.com/vi/xBt0MMxDNOw/default.jpg",
+      "uId": "5911f8e098267ba4b34b8424",
+      "uNm": "ROBIT",
+      "pl": {
+        "id": 308,
+        "name": "Indie, pop, alternative, new wave 279"
+      },
+      "pId": "68f63fb7d191b5849eeab870",
+      "nbR": 3,
+      "nbL": 3,
+      "score": 6,
+      "trackUrl": "//youtube.com/watch?v=xBt0MMxDNOw"
+    },
+    {
+      "_id": "68f5e8ecd191b5849eeab85c",
+      "eId": "/yt/IyEkx_406-8",
+      "name": "Color Palette - Zombie",
+      "img": "https://i.ytimg.com/vi/IyEkx_406-8/default.jpg",
+      "uId": "5911f8e098267ba4b34b8424",
+      "uNm": "ROBIT",
+      "pl": {
+        "id": 308,
+        "name": "Indie, pop, alternative, new wave 279"
+      },
+      "pId": "68f5e8ecd191b5849eeab85c",
+      "nbR": 3,
+      "nbL": 2,
+      "score": 5,
+      "trackUrl": "//youtube.com/watch?v=IyEkx_406-8"
+    },
+    {
+      "_id": "68f884a1d191b5849eeab8df",
+      "eId": "/yt/t_pVJATW19c",
+      "name": "Alizarina & Vadé - Di Li Do",
+      "img": "https://i.ytimg.com/vi/t_pVJATW19c/default.jpg",
+      "uId": "5438c677e04b7b4fca7fb4f3",
+      "uNm": "jacques mercier",
+      "pl": {
+        "id": 23,
+        "name": "world"
+      },
+      "pId": "68f884a1d191b5849eeab8df",
+      "nbR": 3,
+      "nbL": 1,
+      "score": 4,
+      "trackUrl": "//youtube.com/watch?v=t_pVJATW19c"
+    },
+    {
+      "_id": "68fb8211d191b5849eeab930",
+      "eId": "/yt/1jiwfKuBEUI",
+      "name": "Psychedelic Porn Crumpets - The Real Contra Band",
+      "img": "https://i.ytimg.com/vi/1jiwfKuBEUI/default.jpg",
+      "uId": "544c39c3e04b7b4fca803438",
+      "uNm": "Stefanos Mavrogenis",
+      "pl": null,
+      "pId": "68fb8211d191b5849eeab930",
+      "nbR": 3,
+      "nbL": 1,
+      "score": 4,
+      "trackUrl": "//youtube.com/watch?v=1jiwfKuBEUI"
+    },
+    {
+      "_id": "68fcfaa2d191b5849eeab96d",
+      "eId": "/yt/ItG4snK23oY",
+      "name": "The Asteroid No.4 - Adelaide",
+      "img": "https://i.ytimg.com/vi/ItG4snK23oY/default.jpg",
+      "uId": "5911f8e098267ba4b34b8424",
+      "uNm": "ROBIT",
+      "pl": {
+        "id": 308,
+        "name": "Indie, pop, alternative, new wave 279"
+      },
+      "pId": "68fcfaa2d191b5849eeab96d",
+      "nbR": 3,
+      "nbL": 1,
+      "score": 4,
+      "trackUrl": "//youtube.com/watch?v=ItG4snK23oY"
+    },
+    {
+      "_id": "68f834cfd191b5849eeab8c9",
+      "eId": "/yt/fLt03BAQG0M",
+      "name": "Kneecap And Paul Hartnoll - Saŷonara (Official Video)",
+      "img": "https://i.ytimg.com/vi/fLt03BAQG0M/default.jpg",
+      "uId": "544c39c3e04b7b4fca803438",
+      "uNm": "Stefanos Mavrogenis",
+      "pl": null,
+      "pId": "68f834cfd191b5849eeab8c9",
+      "nbR": 4,
+      "nbL": 0,
+      "score": 4,
+      "trackUrl": "//youtube.com/watch?v=fLt03BAQG0M"
+    },
+    {
+      "_id": "68f5a50fd191b5849eeab84d",
+      "eId": "/yt/KpWqfrX9908",
+      "name": "Arcade Fire - Suburban War (Official Lyric Video)",
+      "img": "https://i.ytimg.com/vi/KpWqfrX9908/default.jpg",
+      "uId": "5a47d7376605de494ce26bfe",
+      "uNm": "redAster",
+      "pl": {
+        "id": 62,
+        "name": "Hell Help Me, 'Cause Heaven Wouldn't"
+      },
+      "pId": "68f5a50fd191b5849eeab84d",
+      "nbR": 3,
+      "nbL": 1,
+      "score": 4,
+      "trackUrl": "//youtube.com/watch?v=KpWqfrX9908"
+    },
+    {
+      "_id": "68f9a21ed191b5849eeab8f8",
+      "eId": "/yt/PF-lY580Hwg",
+      "name": "Yes, sir i can boogie - Baccara Lyrics",
+      "img": "https://i.ytimg.com/vi/PF-lY580Hwg/default.jpg",
+      "uId": "518b5a447e91c862b2adea1a",
+      "uNm": "Israel Lindenbaum",
+      "pl": {
+        "id": 3,
+        "name": "swing/soul/blues/jazz/down beat/oldies/folk/funk"
+      },
+      "pId": "68f9a21ed191b5849eeab8f8",
+      "nbR": 4,
+      "nbL": 0,
+      "score": 4,
+      "trackUrl": "//youtube.com/watch?v=PF-lY580Hwg"
+    },
+    {
+      "_id": "68f515f1d191b5849eeab82a",
+      "eId": "/yt/mhsYOzdJjI0",
+      "name": "The Temptations - Get Ready (Lyric Video)",
+      "img": "https://i.ytimg.com/vi/mhsYOzdJjI0/default.jpg",
+      "uId": "555361d14bf212908fb2b6dc",
+      "uNm": "Shannon J",
+      "pl": {
+        "id": 62,
+        "name": "Empire Records vibes"
+      },
+      "pId": "68f515f1d191b5849eeab82a",
+      "nbR": 4,
+      "nbL": 0,
+      "score": 4,
+      "trackUrl": "//youtube.com/watch?v=mhsYOzdJjI0"
+    },
+    {
+      "_id": "68f50cbfd191b5849eeab811",
+      "eId": "/yt/2V2CahlXB3k",
+      "name": "Paquita La Del Barrio - Cero A La Izquierda (Visualizador Oficial)",
+      "img": "https://i.ytimg.com/vi/2V2CahlXB3k/default.jpg",
+      "uId": "555361d14bf212908fb2b6dc",
+      "uNm": "Shannon J",
+      "pl": {
+        "id": 40,
+        "name": "Latinx"
+      },
+      "pId": "68f50cbfd191b5849eeab811",
+      "nbR": 3,
+      "nbL": 1,
+      "score": 4,
+      "trackUrl": "//youtube.com/watch?v=2V2CahlXB3k"
+    },
+    {
+      "_id": "68fc4900d191b5849eeab93a",
+      "eId": "/yt/6kHXwRkmAuw",
+      "name": "Reneé Rapp - Kiss It Kiss It (Official Lyric Video)",
+      "img": "https://i.ytimg.com/vi/6kHXwRkmAuw/default.jpg",
+      "uId": "68fc47c91b897be022758321",
+      "uNm": "Sasha Henriksen",
+      "pl": {
+        "id": 0,
+        "name": "Pop Vibes"
+      },
+      "pId": "68fc4900d191b5849eeab93a",
+      "nbR": 3,
+      "nbL": 1,
+      "score": 4,
+      "trackUrl": "//youtube.com/watch?v=6kHXwRkmAuw"
+    },
+    {
+      "_id": "68fcf7f6d191b5849eeab968",
+      "eId": "/yt/dUprWp0W0x0",
+      "name": "Ghost Hounds - Past The Point Of Rescue (Official Audio)",
+      "img": "https://i.ytimg.com/vi/dUprWp0W0x0/default.jpg",
+      "uId": "555361d14bf212908fb2b6dc",
+      "uNm": "Shannon J",
+      "pl": {
+        "id": 20,
+        "name": "Cigarettes and Cow Boy Boots"
+      },
+      "pId": "68fcf7f6d191b5849eeab968",
+      "nbR": 3,
+      "nbL": 1,
+      "score": 4,
+      "trackUrl": "//youtube.com/watch?v=dUprWp0W0x0"
+    },
+    {
+      "_id": "68fbad7bd191b5849eeab937",
+      "eId": "/yt/Leqg966cZrQ",
+      "name": "Jake Vaadeland - Everybody Loves My Little Darling (Official Video)",
+      "img": "https://i.ytimg.com/vi/Leqg966cZrQ/default.jpg",
+      "uId": "544c39c3e04b7b4fca803438",
+      "uNm": "Stefanos Mavrogenis",
+      "pl": {
+        "id": 202,
+        "name": "Americana"
+      },
+      "pId": "68fbad7bd191b5849eeab937",
+      "nbR": 3,
+      "nbL": 1,
+      "score": 4,
+      "trackUrl": "//youtube.com/watch?v=Leqg966cZrQ"
+    },
+    {
+      "_id": "68f71d10d191b5849eeab890",
+      "eId": "/yt/15YD1ZJYGqQ",
+      "name": "Le Labyrinthe - Bienvenue à bord 🛳️",
+      "img": "https://i.ytimg.com/vi/15YD1ZJYGqQ/default.jpg",
+      "uId": "5438c677e04b7b4fca7fb4f3",
+      "uNm": "jacques mercier",
+      "pl": {
+        "id": 1,
+        "name": "français"
+      },
+      "pId": "68f71d10d191b5849eeab890",
+      "nbR": 3,
+      "nbL": 1,
+      "score": 4,
+      "trackUrl": "//youtube.com/watch?v=15YD1ZJYGqQ"
+    },
+    {
+      "_id": "68f4fc7bd191b5849eeab7fe",
+      "eId": "/yt/t0ETWMowkAA",
+      "name": "The Creatures - SAY (Demo Mount Venus) ",
+      "img": "https://i.ytimg.com/vi/t0ETWMowkAA/default.jpg",
+      "uId": "5911f8e098267ba4b34b8424",
+      "uNm": "ROBIT",
+      "pl": {
+        "id": 308,
+        "name": "Indie, pop, alternative, new wave 279"
+      },
+      "pId": "68f4fc7bd191b5849eeab7fe",
+      "nbR": 3,
+      "nbL": 1,
+      "score": 4,
+      "trackUrl": "//youtube.com/watch?v=t0ETWMowkAA"
+    },
+    {
+      "_id": "68fca732d191b5849eeab947",
+      "eId": "/yt/mJtPVnQgYCg",
+      "name": "Zaho - Amour Propre (Clip officiel)",
+      "img": "https://i.ytimg.com/vi/mJtPVnQgYCg/default.jpg",
+      "uId": "555361d14bf212908fb2b6dc",
+      "uNm": "Shannon J",
+      "pl": {
+        "id": 52,
+        "name": "French Zik"
+      },
+      "pId": "68fca732d191b5849eeab947",
+      "nbR": 3,
+      "nbL": 1,
+      "score": 4,
+      "trackUrl": "//youtube.com/watch?v=mJtPVnQgYCg"
+    },
+    {
+      "_id": "68fcff6ad191b5849eeab96f",
+      "eId": "/yt/Hky1nJ256pQ",
+      "name": "DOGS - Legendary Lovers (Demo)",
+      "img": "https://i.ytimg.com/vi/Hky1nJ256pQ/default.jpg",
+      "uId": "5911f8e098267ba4b34b8424",
+      "uNm": "ROBIT",
+      "pl": {
+        "id": 308,
+        "name": "Indie, pop, alternative, new wave 279"
+      },
+      "pId": "68fcff6ad191b5849eeab96f",
+      "nbR": 3,
+      "nbL": 0,
+      "score": 3,
+      "trackUrl": "//youtube.com/watch?v=Hky1nJ256pQ"
+    },
+    {
+      "_id": "68f51ad5d191b5849eeab839",
+      "eId": "/yt/VJi_PMmgdaA",
+      "name": "Jac Ross - You Can't Hide (Official Audio)",
+      "img": "https://i.ytimg.com/vi/VJi_PMmgdaA/default.jpg",
+      "uId": "555361d14bf212908fb2b6dc",
+      "uNm": "Shannon J",
+      "pl": {
+        "id": 38,
+        "name": "Lone Wolf's Doom Grass"
+      },
+      "pId": "68f51ad5d191b5849eeab839",
+      "nbR": 3,
+      "nbL": 0,
+      "score": 3,
+      "trackUrl": "//youtube.com/watch?v=VJi_PMmgdaA"
+    }
+  ]
+}
